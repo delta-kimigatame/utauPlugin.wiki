@@ -9,10 +9,10 @@
 
 # 目次
 1. [導入方法](Install)
-2. チュートリアル
+2. [使い方](Tutorial)
 3. APIリファレンス
    1. utauPlugin
-      1. UtauPlugin
+      1. [UtauPlugin](API/UtauPlugin/UtauPlugin)
          1. EntryMethods
       2. Ust
       3. Note
