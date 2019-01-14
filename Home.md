@@ -26,8 +26,9 @@
          8. [Vibrato](Vibrato)
          9. [AliasData](AliasData)
    2. UtauVoiceBank
-      1. [UtauVoiceBank](UtauVoiceBank)
+      1. [VoiceBank](VoiceBank)
       2. [MapValue](MapValue)
       3. [Oto](Oto)
    3. Wave
       1. [Wave](Wave)
+         1. [Header](Wave_Header)

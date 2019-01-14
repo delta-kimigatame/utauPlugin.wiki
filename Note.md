@@ -45,10 +45,10 @@
 
 各パラメータがInit,Has,Set,Get,IsChangedが使えます．
 
-具体的なAPIは[早見表](Note_Simplified)参照
-
 ただし，セクションNo,ノート長,歌詞，音高，先行発声はノート初期化時に必ずInitされるためHasはありません．
 
+
+具体的なAPIは[早見表](Note_Simplified)参照
 
 #### `int GetMsLength()`
 テンポとノート長から，ms単位のノート長を計算し返します．

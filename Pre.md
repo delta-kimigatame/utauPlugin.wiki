@@ -2,6 +2,9 @@
 `namespace utauPlugin`
 
 先行発声値を扱います．
+
+必要な操作は全てNoteにメソッドが定義されているため，
+通常はここに記載のあるメソッドを利用する必要はありません．
 ***
 #### `Pre(string pre)`
 #### `Pre(int pre)`
