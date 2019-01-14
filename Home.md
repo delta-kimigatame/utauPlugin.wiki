@@ -14,17 +14,19 @@
    1. utauPlugin
       1. [UtauPlugin](UtauPlugin)
          1. [EntryMethods](EntryMethod)
-      2. Ust
-      3. Note
-         1. Entry
-         2. Pre
-         3. Mode2Pitch
-         4. Envelope
-         5. Vibrato
-         6. Alias
+      2. [Ust](Ust)
+      3. [Note](Note)
+         1. [Entry](Entry)
+         2. [NoteNum](NoteNum)
+         3. [Pre](Pre)
+         4. [Pitches](Pitches)
+         5. [Mode2Pitch](Mode2Pitch)
+         6. [Envelope](Envelope)
+         7. [Vibrato](Vibrato)
+         8. [AliasData](AliasData)
    2. UtauVoiceBank
-      1. UtauVoiceBank
-      2. MapValue
-      3. Oto
+      1. [UtauVoiceBank](UtauVoiceBank)
+      2. [MapValue](MapValue)
+      3. [Oto](Oto)
    3. Wave
-      1. Wave
+      1. [Wave](Wave)

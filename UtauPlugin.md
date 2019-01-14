@@ -1,4 +1,4 @@
-# `UtauPlugin(base Ust)`
+# UtauPlugin([base Ust](Ust))
 `namespace utauPlugin`
 
 UTAUプラグインに必要な操作を扱います．
@@ -14,6 +14,8 @@ filePathを渡さない場合，メソッドを実行する前に
 |変数名|説明|
 |:------------------|:-----------------------------------|
 |`VoiceBank UtauPlugin.vb`|oto.iniとprefix.mapの情報が格納されます．|
+
+継承しているパラメータについては[Ust](Ust)参照
 
 
 ***

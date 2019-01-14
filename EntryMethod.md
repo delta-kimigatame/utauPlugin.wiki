@@ -1,4 +1,4 @@
-# `UtauPlugin.EntryMethod`
+# UtauPlugin.EntryMethod
 `namespace utauPlugin`
 
 UTAUプラグインデータの読み書きに使う処理をdelegateを使って実装しています．
