@@ -1,4 +1,5 @@
-# Note.NumŠÖ˜A
+# Note
+## NumŠÖ˜A
 
 
 #### `void InitNum(string num)`

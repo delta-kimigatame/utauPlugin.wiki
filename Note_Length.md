@@ -1,4 +1,5 @@
-# Note.LengthŠÖ˜A
+# Note
+## LengthŠÖ˜A
 
 
 #### `void InitLength(string length)`

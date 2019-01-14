@@ -1,4 +1,5 @@
-# Note.LyricŠÖ˜A
+# Note
+## LyricŠÖ˜A
 
 #### `void InitLyric(string lyric)`
 ‰ÌŒ‚ğ‰Šú‰»‚µ‚Ü‚·D
