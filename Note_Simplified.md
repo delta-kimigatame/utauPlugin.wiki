@@ -41,7 +41,7 @@ mode2—p‚Ìƒsƒbƒ`‚Ìƒpƒ‰ƒ[ƒ^‚Í“à•”“I‚É‚ÍˆêŠ‡‚ÅéŒ¾‚³‚êCŠeƒpƒ‰ƒ[ƒ^‚ÌInit‚Íƒvƒ‰ƒ
 |ƒGƒ“ƒgƒŠ–¼|à–¾|type|Init|Has|Set|Get|IsChanged|‰Šú’l|
 |:-------|:-------|:-------|:-------|:-------|:-------|:-------|:-------|:-------|
 |PBS=|mode2—pƒsƒbƒ`‚ÌŠJnˆÊ’u|string|InitPbs|HasMode2Pitch|SetPbs|GetPbs|PbsIsChanged|"-50"|
-|PBW=|mode2—pƒ|ƒ‹ƒ^ƒƒ“ƒg‚ÌŠÔŠu|List&lt;float&gt;|InitPbw|HasMode2Pitch|SetPbw|GetPbw|PbwIsChanged|‹ó‚ÌList<float>|
+|PBW=|mode2—pƒ|ƒ‹ƒ^ƒƒ“ƒg‚ÌŠÔŠu|List&lt;float&gt;|InitPbw|HasMode2Pitch|SetPbw|GetPbw|PbwIsChanged|List<float>{-50}|
 |PBY=|mode2—pƒ|ƒ‹ƒ^ƒƒ“ƒg‚Ì‰¹‚|List&lt;float&gt;|InitPby|HasMode2Pitch|SetPby|GetPby|PbyIsChanged|‹ó‚ÌList<float>|
 |PBM=|mode2—pƒsƒbƒ`ƒxƒ“ƒh‚Ìí—Ş|List&lt;string&gt;|InitPbm|HasMode2Pitch|SetPbm|GetPbm|PbmIsChanged|‹ó‚ÌList<string>|
 
